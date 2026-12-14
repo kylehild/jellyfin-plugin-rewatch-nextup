@@ -54,7 +54,10 @@ public class Plugin : BasePlugin<RewatchNextUpConfiguration>, IHasWebPages
 public class ServiceRegistrator : IPluginServiceRegistrator
 {
     public void RegisterServices(IServiceCollection serviceCollection, IServerApplicationHost applicationHost)
-        => serviceCollection.Configure<MvcOptions>(options => options.Filters.AddService<RewatchNextUpFilter>());
+    {
+        serviceCollection.AddScoped<RewatchNextUpFilter>();
+        serviceCollection.Configure<MvcOptions>(options => options.Filters.AddService<RewatchNextUpFilter>());
+    }
 }
 
 public sealed class RewatchNextUpFilter : IActionFilter
