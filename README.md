@@ -13,11 +13,11 @@ The plugin does not change `Played`, `PlayCount`, `LastPlayedDate`, or resume po
 ## Install
 
 1. In Jellyfin, go to **Dashboard > Plugins > Repositories**.
-2. Add `https://raw.githubusercontent.com/lanjak/jellyfin-plugin-rewatch-nextup/main/manifest.json`.
+2. Add `https://raw.githubusercontent.com/kylehild/jellyfin-plugin-rewatch-nextup/codex/kylehild-jellyfin-release/manifest.json`.
 3. Go to **Catalog**, find **Rewatch Next Up**, and install it.
 4. Restart Jellyfin.
 
-To install manually, download the ZIP package from [Releases](https://github.com/lanjak/jellyfin-plugin-rewatch-nextup/releases), extract it to `<config>/plugins/Rewatch Next Up_<version>/`, and restart Jellyfin.
+To install manually, download the ZIP package from [Releases](https://github.com/kylehild/jellyfin-plugin-rewatch-nextup/releases), extract it to `<config>/plugins/Rewatch Next Up_<version>/`, and restart Jellyfin.
 
 To stop the plugin, disable it in **Dashboard > Plugins** and restart Jellyfin.
 
@@ -27,6 +27,7 @@ To stop the plugin, disable it in **Dashboard > Plugins** and restart Jellyfin.
 | ------ | -------- |
 | 1.0.0.0 | 12.2 |
 | 1.1.0.0 | 12.2 |
+| 1.2.0.0 | 12.2 |
 
 ## Build
 

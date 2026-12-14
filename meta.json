@@ -4,9 +4,9 @@
   "guid": "a3520f75-7cfe-49e0-9b30-a3c108a5a4ce",
   "name": "Rewatch Next Up",
   "overview": "Continue Next Up from the latest rewatch position",
-  "owner": "lanjak",
+  "owner": "kylehild",
   "targetAbi": "12.2.0.0",
-  "version": "1.1.0.0",
+  "version": "1.2.0.0",
   "status": "Active",
   "autoUpdate": false,
   "assemblies": [
