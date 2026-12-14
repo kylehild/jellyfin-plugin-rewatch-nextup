@@ -6,7 +6,7 @@
   "overview": "Continue Next Up from the latest rewatch position",
   "owner": "kylehild",
   "targetAbi": "12.2.0.0",
-  "version": "1.2.0.0",
+  "version": "1.2.0.1",
   "status": "Active",
   "autoUpdate": false,
   "assemblies": [

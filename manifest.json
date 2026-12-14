@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.2.0.1",
+        "changelog": "Register the Next Up request filter with the service container.",
+        "targetAbi": "12.2.0.0",
+        "sourceUrl": "https://github.com/kylehild/jellyfin-plugin-rewatch-nextup/releases/download/v1.2.0.1/rewatch-nextup_1.2.0.1.zip",
+        "checksum": "b51dd48e68b42052dc0092ca41c78063",
+        "timestamp": "2026-12-14T02:26:17Z"
+      },
+      {
         "version": "1.2.0.0",
         "changelog": "Add optional latest rewatch position continuation.",
         "targetAbi": "12.2.0.0",
